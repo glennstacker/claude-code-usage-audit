@@ -6,7 +6,7 @@ One Python file, no dependencies. It reads the session logs Claude Code already 
 
 ## Why
 
-I can't write code, but I run Claude Code every day, with dozens of scheduled tasks, and I wanted to know why my weekly usage was going so fast. When I ran this on my own logs, more than half of my usage was going to sessions I had let run far too long. Once I could see that, I knew what to change: start a new session at each natural break, and trim the files every session loads at the start.
+I can't write code, but I run Claude Code every day, with dozens of scheduled tasks, and I wanted to know why my weekly usage was going so fast. When I ran this on my own logs, more than half of my usage was going to sessions that had dragged on too long. Once I could see that, I knew what to change: start a new session at each natural break, and trim the files every session loads at the start.
 
 ## Usage
 
